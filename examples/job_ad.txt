@@ -1,0 +1,3 @@
+Machine Learning Engineer
+
+We are looking for a machine learning engineer. You will train deep learning models with PyTorch and deploy them with Docker. Experience with Python and SQL is required. Good communication skills in English are a plus.

@@ -1,0 +1,61 @@
+# ESCOX 4.0 settings. Every command reads this file.
+paths:
+  skills: data/taxonomies/unified_skills.csv    # ESCO + Lightcast AI + O*NET in one table
+  lightcast: data/taxonomies/lightcast_ai_skills.csv
+  work: work                                    # the skill index is stored here (built once)
+
+models:
+  # backend: "st" = sentence-transformers model, "hash" = tiny CPU stand-in for smoke tests only
+  embed_backend: st
+  embed_model: Qwen/Qwen3-Embedding-0.6B
+  # Instruction placed before every job-ad sentence (queries). Skills (documents) get no instruction.
+  # Leave empty for models without instructions (for example BAAI/bge-m3).
+  query_instruction: "Instruct: Given a sentence from a job advertisement, retrieve the skills, knowledge or tools it requires\nQuery: "
+  embed_batch: 128
+  embed_max_len: 256
+
+  # backend: "st" = cross-encoder, "none" = skip reranking
+  rerank_backend: st
+  rerank_model: BAAI/bge-reranker-v2-m3          # alternative: Qwen/Qwen3-Reranker-0.6B
+  rerank_batch: 128
+  rerank_max_len: 256
+
+  # backend: "hf" = open-weight chat model run locally, "none" = skip, "mock" = smoke tests only
+  llm_backend: hf
+  llm_model: Qwen/Qwen2.5-7B-Instruct
+  llm_4bit: false                                # set true on a 16 GB GPU (T4)
+  llm_batch: 8
+  llm_max_new_tokens: 450
+
+
+prepare:
+  split: {tune: 0.25, eval: 0.15, case: 0.60}    # by job id, fixed for good
+  min_sentence_chars: 15
+  max_sentence_chars: 500
+  max_sentences_per_job: 80
+
+align:
+  top_k: 5
+  exact_cos: 0.86        # at or above: treated as the same skill (calibrate on the gold pairs)
+  close_cos: 0.70        # between close and exact: candidate, needs LLM or human check
+
+extract:
+  taxonomies: [ESCO, Lightcast, ONET]            # remove entries for the ablations
+  top_k_per_taxonomy: 6                          # per sentence
+  min_cos: 0.40
+  lexical_bonus: 0.15
+  max_candidates_per_job: 90                     # sent to the reranker
+  min_rerank: 0.10
+  max_verify_per_job: 45                         # sent to the LLM
+  verify_group: 12                               # candidates per LLM prompt (short prompts, short answers)
+  rerank_text: short                             # what the reranker reads per skill: short | name | full
+  final_rerank_no_llm: 0.50                      # decision rule when the LLM is switched off
+  chunk_jobs: 10                                 # results are saved and progress is printed every N jobs
+
+score:
+  alpha: 1.0                                     # weight of the tier gate
+  lambda_enabling: 0.5                           # AI-enabling skills count this much in the gate
+  weights: {demand: 0.3, specificity: 0.3, centrality: 0.2, agreement: 0.1, emergence: 0.1}
+  early_years: [2022, 2023, 2024]
+  late_years: [2025, 2026]
+  min_jobs: 5                                    # skills seen in fewer ads are reported but not ranked

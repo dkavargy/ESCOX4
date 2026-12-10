@@ -1,0 +1,14 @@
+sentence-transformers>=3.0
+transformers>=4.51
+accelerate
+bitsandbytes
+torch
+numpy
+pandas
+pyarrow
+networkx
+scikit-learn
+pyyaml
+openpyxl
+gradio
+pypdf

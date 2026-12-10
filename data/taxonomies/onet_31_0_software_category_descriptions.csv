@@ -1,0 +1,153 @@
+element_id,element_name,description
+2.E,Software Skills,Using specific programs and applications for work tasks.
+2.E.1,Business function specific software,"Software to manage business operations, including project management, sales, or logistics."
+2.E.1.a,Helpdesk or call center software,Software to enable help desk or call center operations.
+2.E.1.b,Procurement software,"Software to manage contracts or agreements with suppliers, negotiate conditions, or buy products or services."
+2.E.1.c,Human resources software,"Software to manage employee evaluations, track wages or absenteeism, maintain safety records, or manage hours or time off."
+2.E.1.d,Materials requirements planning logistics and supply chain software,"Software to manage, monitor, or optimize the flow of goods or services from an origin point to a destination."
+2.E.1.e,Project management software,"Software to plan, organize, staff, or control the completion of a product or set of tasks."
+2.E.1.f,Inventory management software,Software to maintain the inventory of businesses including restaurants or retail shops.
+2.E.1.g,Bar coding software,"Software to interpret, print, or create bar codes for identifying commercial products or parts."
+2.E.1.h,Label making software,Software to create or print custom labels with text or graphics.
+2.E.1.i,Expert system software,Software to solve complex problems by applying rules to a set of known facts.
+2.E.1.j,License management software,Software to manage or monitor the use of software with license restrictions. May track the number of copies in use or computer hardware configurations.
+2.E.1.k,Office suite software,"Software to provide word processing, spreadsheet, e-mail, presentations, or data management capabilities."
+2.E.1.l,Sales and marketing software,"Software to manage, plan, analyze, or automate marketing campaigns, content creation, or social media interactions."
+2.E.1.m,Mailing and shipping software,"Software to print postage stamps or shipping labels, or manage pickup or delivery of shipments."
+2.E.1.n,Audit software,"Software to manage internal company audits or controls. May analyze or extract data, detect forgeries, or provide ongoing monitoring."
+2.E.1.o,Procedure management software,"Software to create, manage, or monitor various work flow procedures, to increase efficiency in time or costs."
+2.E.1.p,Process mapping and design software,"Software to create visual representations of business work flows, also called flow charts or workflow diagrams."
+2.E.2,Finance accounting and enterprise resource planning ERP software,"Software to manage financial activities, including accounts payable, accounts receivable, billing, cost analysis, tax preparation, or financial reporting."
+2.E.2.a,Accounting software,"Software to enable business functions relating to accounting, such as recording transactions or managing budgets."
+2.E.2.b,Enterprise resource planning ERP software,"Software to integrate, monitor, or analyze data from multiple business operations within a unified system."
+2.E.2.c,Tax preparation software,Software to manage or prepare financial information for tax reporting purposes.
+2.E.2.d,Financial analysis software,Software to gather information or conduct financial analysis.
+2.E.2.e,Time accounting software,Software to submit or manage time accounting for human resources.
+2.E.2.f,Billing and invoicing software,"Software to organize or automate billing, invoicing, or payment collection processes."
+2.E.3,Computer game or entertainment software,Software to play games or provide entertainment on a computer.
+2.E.3.a,Action games,Software games that focus on action or dexterity skills.
+2.E.3.b,Music or sound editing software,"Software to record or convert analog sounds to a digital format, or to apply effects such as fades, noise filtering, or volume adjustment."
+2.E.4,Content authoring and editing software,Software to create or edit digital content.
+2.E.4.a,Pattern design software,Software to design or print custom cross-stitch or needlework patterns. May import photos or hand-drawn images.
+2.E.4.b,Graphics or photo imaging software,"Software to draw or manipulate images. May adjust colors, add text, or apply special effects."
+2.E.4.c,Video creation and editing software,Software to enable production of video content.
+2.E.4.d,Word processing software,"Software to create, edit, store, or print documents."
+2.E.4.e,Charting software,Software to draw or create diagrams or charts. May include pre-built templates.
+2.E.4.f,Presentation software,"Software to create presentations, speeches, or slideshows."
+2.E.4.g,Web page creation and editing software,Software to develop or edit web sites or individual pages.
+2.E.4.h,Calendar and scheduling software,Software to plan or organize the activities of a person or group.
+2.E.4.i,Spreadsheet software,Software to create or edit numbers or text organized into rows and columns of cells. May include formulas which recalculate values based on other cells.
+2.E.4.j,Optical character reader OCR or scanning software,"Software to convert an image of text, such as a scanned paper document or electronic fax file, into electronic text which can be edited or used in other applications."
+2.E.4.k,Desktop publishing software,"Software to create or edit text and graphics into documents such as books, magazines, brochures, or manuals."
+2.E.5,Content management software,"Software to organize, store, or manage documents or media."
+2.E.5.a,Content workflow software,"Software to create, manage, or optimize content creation processes. May include collaboration or scheduling features."
+2.E.5.b,Document management software,"Software to store, organize, or search documents or files from other software or from paper copies."
+2.E.5.c,File versioning software,Software to archive and track edits to files for comparison and reference.
+2.E.6,Data management and query software,"Software to store, retrieve, or analyze data."
+2.E.6.a,Categorization or classification software,Software to organize or label large amounts of information for easier searching or management.
+2.E.6.b,Clustering software,Software to combine and share resources across different technology tiers or architectures.
+2.E.6.c,Customer relationship management CRM software,Software to manage customer interactions.
+2.E.6.d,Data base management system software,"Software to store, organize, or provide access to a set of related information."
+2.E.6.e,Data base reporting software,Software to produce summaries or visualizations of raw data stored in a database system.
+2.E.6.f,Data base user interface and query software,"Software to query, present, or edit information stored in a database sytem."
+2.E.6.g,Data mining software,Software to access or automatically extract information from a data source.
+2.E.6.h,Information retrieval or search software,Software to efficiently search or access data from sources such as large collections of documents.
+2.E.6.i,Metadata management software,"Software to manage or store ""data about data"" such as author, creation date, file size, or keywords."
+2.E.6.j,Object oriented data base management software,"Software to store, organize, or provide access to data represented as a set of objects, rather than tables."
+2.E.6.k,Portal server software,Software to manage or create information portals.
+2.E.6.l,Transaction server software,"Software to isolate business logic in programs from platform-specific code, so each can be maintained independently. May provide transaction management, clustering, failover, or load balancing."
+2.E.6.m,Business intelligence and data analysis software,"Software to present, visualize, or analyze data to help businesses make informed decisions."
+2.E.7,Development software,"Software to design, build, test, or maintain applications."
+2.E.7.a,Configuration management software,"Software to control, create, manage, or record the physical or functional characteristics of hardware or software."
+2.E.7.b,Development environment software,Software to create or maintain applications which run on a computer or mobile device.
+2.E.7.c,Enterprise application integration software,Software to connect different business systems to improve scalability or streamline work flows.
+2.E.7.d,Graphical user interface development software,Software to create or maintain applications which interact with users through a graphical interface.
+2.E.7.e,Object or component oriented development software,Software to create or maintain applications using object-oriented programming concepts.
+2.E.7.f,Program testing software,Software to test or evaluate applications to ensure they comply with specified requirements.
+2.E.7.g,Requirements analysis and system architecture software,"Software to create, manage, or monitor product development processes to comply with standards, specifications, or risk management policies."
+2.E.7.h,Web platform development software,Software to create or maintain applications accessed through web sites or using web technologies such as HTML.
+2.E.7.i,Compiler and decompiler software,Software to transform code from one language to another. May convert human-readable source code into machine language.
+2.E.8,Educational or reference software,Software to support learning or to access reference information.
+2.E.8.a,Foreign language software,"Software to translate text from one language to another, or to aid in learning or translating languages."
+2.E.8.b,Computer based training software,"Software to create, manage, or provide instructional material or courses accessed from a computer."
+2.E.8.c,Spell checkers,Software to check the spelling of words in a document against a dictionary of preferred spellings.
+2.E.8.d,Route navigation software,Software to assist users in moving from one location to another along a selected path or route.
+2.E.8.e,Multi-media educational software,Software to educate children or students using interactive or gaming elements.
+2.E.8.f,Dictionary software,Software to provide the meaning and spelling of words. May include etymology or thesaurus features.
+2.E.8.g,Voice synthesizer and recognition software,Software to generate or understand spoken words in order to provide alternative or easier-to-use application interfaces.
+2.E.8.h,Geographic information system,"Software to capture, manage, analyze, or display geographically-referenced information."
+2.E.9,Industry specific software,Software to support specific industries or specialized fields.
+2.E.9.a,Aviation ground support software,Software to enable aircraft ground support operations. May include aircraft maintenence or baggage handling features.
+2.E.9.b,Facilities management software,"Software to track, monitor, or analyze a facility's assets, space availability, or tenant information."
+2.E.9.c,Computer aided design CAD software,Software to design 2D or 3D objects. May include engineering or architectural features.
+2.E.9.d,Analytical or scientific software,"Software to capture data, perform analysis, or generate reports or visualizations to support scientific research."
+2.E.9.e,Compliance software,"Software to monitor, check, or correct processes to achieve compliance with standards or federal, state, or local regulations."
+2.E.9.f,Flight control software,Software to identify and respond to changes in aircraft stability or control characteristics in order to maintain flight performance.
+2.E.9.g,Industrial control software,"Software to control, configure, or monitor industrial processes. May communicate with intelligent electronic devices."
+2.E.9.h,Library software,"Software to acquire, catalog, search, or manage circulation of books or other library materials."
+2.E.9.i,Medical software,"Software to evaluate, plan, or redesign healthcare procedures. May include reporting or visualization features."
+2.E.9.j,Point of sale POS software,Software to enable billing and purchase of goods or services at retail markets or shops. May provide sales reports.
+2.E.9.k,Computer aided manufacturing CAM software,Software to control machine tools which fabricate or assemble objects.
+2.E.9.l,Manufacturing execution system MES software,"Software to measure, control, or monitor production activities. May include material tracking, quality control, or scheduling features."
+2.E.9.m,Computer aided design CAD and computer aided manufacturing CAM system,Software to create and fabricate objects using computer-aided design (CAD) and computer-aided manufacturing (CAM) features.
+2.E.9.n,Legal management software,"Software to enable operations of legal offices or courts. May include management of appointments, plantiffs or defendants, documents, or fees."
+2.E.9.o,Risk management data and analysis software,"Software to collect, analyze, or visualize data to identify or assess risks."
+2.E.10,Network applications software,Software to provide or access services over a network.
+2.E.10.a,Application server software,Software to support or run applications which provide services through a communication protocol.
+2.E.10.b,Desktop communications software,"Software to provide or interact with telephone system, address book, fax, or e-mail services."
+2.E.10.c,Interactive voice response software,"Software to interact with telephone or voice mail callers using a pre-recorded database of voice messages, accepting input from voice or key presses."
+2.E.10.d,Internet directory services software,"Software to create or manage the mapping of files, users, or other network resources to unique identifiers."
+2.E.10.e,Internet browser software,Software to view the contents of web pages and to navigate from one page to another.
+2.E.11,Network management software,"Software to monitor, control, or maintain computer networks."
+2.E.11.a,Network monitoring software,"Software to monitor, analyze, or detect network systems."
+2.E.11.b,Network operating system enhancement software,Software to optimize the operations of OS software to maximize network speed or reliability.
+2.E.11.c,Administration software,"Software to manage computers, peripherals, or printers connected to a network. May detect new hardware or install software on connected devices."
+2.E.11.d,Internet protocol IP multimedia subsystem software,Software to enable services using the IP Multimedia Subsystem standard.
+2.E.11.e,Cloud-based management software,"Software to manage hybrid, private, or public cloud-based systems and infrastructure."
+2.E.12,Networking software,Software to manage or support communication or resource sharing across networks.
+2.E.12.a,Access software,Software to enable remote access of a computer system across a network.
+2.E.12.b,Communications server software,"Software to provide voice, fax, or data messaging services for an office or workgroup."
+2.E.12.c,Contact center software,"Software to manage customer interactions across multiple channels such as telephone, email, or social media."
+2.E.12.d,Fax software,"Software to send, receive, or manage faxes."
+2.E.12.e,LAN software,Software to enable communication across a local area network (LAN).
+2.E.12.f,Storage networking software,Software to store or retrieve data on a network-attached device such as a hard drive or tape drive.
+2.E.12.g,Switch or router software,Software to connect a local area network (LAN) to the Internet. May provide network address translation (NAT) or route traffic between LANs.
+2.E.12.h,WAN switching software and firmware,"Software to enable communication across a wide-area network (WAN), which extends over a large geographic area."
+2.E.12.i,Wireless software,Software to enable communication over wireless network protocols.
+2.E.12.j,Network connectivity terminal emulation software,Software to communicate with remote host computers by imitating a hardware-based network terminal such as a VT-100.
+2.E.12.k,Gateway software,Software to enable data flow between two networks.
+2.E.12.l,Bridge software,"Software to forward traffic between network segments, based on data link layer information."
+2.E.12.m,Platform interconnectivity software,Software to enable communication between computers running different operating systems.
+2.E.12.n,Software defined networking/ virtualization software,Software to control or direct network traffic using virtual networks which work in conjunction with a physical network.
+2.E.13,Operating environment software,Software to run or manage computer systems or support applications.
+2.E.13.a,Filesystem software,Software to manage or create a file system for a computing device.
+2.E.13.b,Network operation system software,Software to connect computers or devices to a network by providing or enhancing the base operating system.
+2.E.13.c,Operating system software,Software to provide the operational interface to a computer and provide higher-level services and APIs.
+2.E.13.d,Computer imaging software,"Software to create, manage, or apply images of a computer's operating system and files, to configure or restore computers to a known state."
+2.E.14,Security and protection software,Software to protect systems or data from unauthorized access or threats.
+2.E.14.a,Authentication server software,Software to provide services for authenticating users across a network.
+2.E.14.b,Network security or virtual private network VPN management software,Software to manage network access capabilities or policies.
+2.E.14.c,Network security and virtual private network VPN equipment software,Software to configure or maintain security or virtual private network (VPN) equipment.
+2.E.14.d,Transaction security and virus protection software,"Software to protect sensitive information, ensure the safe transfer of data, or detect or remove malware or computer viruses."
+2.E.14.e,Cloud-based protection or security software,"Software to protect information and resources in cloud environments, or to protect systems by using a cloud-based service for updates or configuration."
+2.E.15,Utility and device driver software,Software to maintain system performance or to enable hardware devices to function properly.
+2.E.15.a,Data conversion software,Software to transform information from one format to another.
+2.E.15.b,Data compression software,Software to encode data in order to reduce storage space or network transmission time.
+2.E.15.c,Device drivers or system software,Software to enable communication between hardware devices and applications or operating systems.
+2.E.15.d,Voice recognition software,Software to convert spoken words into electronic text.
+2.E.15.e,Storage media loading software,"Software to control devices which automatically load or store data on media such as tapes, discs, or drives."
+2.E.15.f,Backup or archival software,Software to back up information from computer systems to additional destinations such as networked servers or tape drives.
+2.E.15.g,Text to speech conversion software,Software to convert electronic text into spoken words.
+2.E.15.h,Eye tracking software,Software to track eye movements via a camera or similar device. May emulate a computer mouse or other input device.
+2.E.16,Information exchange software,"Software to send, receive, or manage information between systems or users."
+2.E.16.a,Electronic mail software,"Software to compose, send, or receive email."
+2.E.16.b,Video conferencing software,Software to enable audio or video conferences between participants using networked devices.
+2.E.16.c,Network conferencing software,"Software to share files, remotely control computers, or transmit real-time data between participants using networked devices."
+2.E.16.d,Instant messaging software,Software to enable private communication between participants using networked devices. May include chat rooms or notification services.
+2.E.16.e,Map creation software,Software to place data or metadata on a map. May include surveying or engineering features.
+2.E.16.f,Mobile operator specific application software,"Software to support operations of mobile network or telecommunications service providers. May include billing, network planning, or customer service features."
+2.E.16.g,Mobile messaging service software,Software to send or receive text or voice messages on a mobile device. May include SMS or voice mail capabilities.
+2.E.16.h,Mobile location based services software,Software to provide content or services based on a device's geographical location.
+2.E.16.i,Cloud-based data access and sharing software,"Software to share or co-author computer files through cloud computing, where documents are stored in a central ""cloud"" of networked servers."
+2.E.17,System management software,"Software to monitor, manage, or maintain IT systems, applications, and infrastructure."
+2.E.17.a,Enterprise system management software,"Software to manage activities across enterprise IT systems, such as evaluating capacity or server availability, monitoring user activities, or installing software."

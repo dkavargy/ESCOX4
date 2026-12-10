@@ -1,0 +1,3 @@
+Maria Example
+
+Data analyst with four years of experience. I build dashboards in Tableau and write SQL queries every day. I have used Python and scikit-learn to train classification models, and I completed a course on deep learning with PyTorch. I speak English and Greek and enjoy presenting results to non-technical colleagues.
